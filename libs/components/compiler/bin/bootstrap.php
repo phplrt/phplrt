@@ -12,7 +12,7 @@ while (dirname($directory) !== $directory) {
     foreach ([$directory . '/autoload.php', $directory . '/vendor/autoload.php'] as $pathname) {
         if (is_file($pathname)) {
             require $pathname;
-            break;
+            break 2;
         }
     }
 
